@@ -1,0 +1,1 @@
+ATHENA is a microservice-based AI platform with a safety-critical C++ decision core and Java application services.
